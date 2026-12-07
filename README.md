@@ -44,7 +44,29 @@ You can flash it to an external drive with your tool of choice, `dd` works fine 
 - This software is provided as is, if you want to make your own profile then feel free to use mine as a template. Of course it's recommended you follow the [actual guide on the ArchWiki](https://wiki.archlinux.org/title/Archiso).
 
 ## Known bugs
-- Sometimes `labwc` will kill itself and kick you back to the login screen, requiring you to log in again. This only happens once per boot. Could be an issue with the autostart.
-- Virtualbox does not make it to the desktop. I don't know why, maybe the bundled Guest Additions are causing it? The `.iso` image works fine everywhere else.
-- Polkit non-functional. Not too sure, currently trying out some different auth agents.
-- ~~Audio does not work yet. Again, I don't really know why. Troubleshooting according to the Archwiki.~~ Paws fixed it!
+
+### Virtualbox does not make it to the desktop
+
+This appears to be a video driver bug, according to the logs.
+
+`[EGL] command: eglInitialize, error: EGL_NOT_INITIALIZED (0x3001), message: "DR12: failed to create screen"`
+
+`[render/vulkan/vulkan.c:182] Could not create instance: ERROR_INCOMPATIBLE_DRIVER (-9)`
+
+### `labwc` kicking you back to `greetd`
+
+~~Sometimes `labwc` will kill itself and kick you back to the login screen, requiring you to log in again. This only happens once per boot. Could be an issue with the autostart.~~ 
+
+This no longer appears to be an issue. Presumably fixed in commit [f4d33abbfa7eccd293adb4b474cfe9875e9a3c0c](https://github.com/knbn1/knb-archiso/commit/f4d33abbfa7eccd293adb4b474cfe9875e9a3c0c)
+
+### Polkit non-functional
+
+Not too sure, currently trying out some different auth agents.
+
+### Audio non-functional/shows "Dummy output"
+
+~~Audio does not work yet. Again, I don't really know why. Troubleshooting according to the Archwiki.~~ 
+
+[Paws fixed it!](https://github.com/knbn1/knb-archiso/commit/c5eb672de15de52cb657a900bdff41c03e8e88e5) Turns out it was some corruption happening to the audio drivers during the EROFS compression stage of `mkarchiso`.
+
+If you still get "Dummy output", it is most likely a hardware problem that this project has no control over.
