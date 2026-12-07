@@ -20,7 +20,7 @@ Notes:
 - You will need approx. 6GB of free storage space to compile it yourself.
 - You will need the [chaotic-aur](https://aur.chaotic.cx/) repo installed on the host before compiling.
 
-`git clone` this repo to download the profile. DO NOT `cd` into it yet!
+Clone this repository to download the profile, either via `git clone` or clicking the green Code button at the top and selecting "Download ZIP". DO NOT `cd` into it yet!
 
 Make sure you have `archiso` installed on your system and build it according to [the wiki instructions](https://wiki.archlinux.org/title/Archiso#Build_the_ISO).
 
@@ -32,11 +32,11 @@ If you get a "disk quota exceeded" error, you should change the work directory t
 
 The resulting `.iso` image will be named `knb-archiso-yyyy.mm.dd-x86_64.iso`, located in whatever you set the output directory as.
 
-You can flash it to an external drive with your tool of choice, `dd` works fine enough.
+After compiling, you can flash it to an external drive with your tool of choice, `dd` works fine enough.
 
 ## Notes:
-- Compiled `.iso` image size is roughly 2.1GB. 
-- 4GB of RAM is recommended for most use cases. Around 2.5GB of that goes to initializing the root filesystem and `cowspace` in RAM.
+- Compiled `.iso` image size is roughly 2GB. 
+- 4GB of RAM is recommended for most use cases. Around 2.3GB of that goes to initializing the root filesystem and `cowspace` in RAM.
 - Tested both on QEMU and several laptops, but stability is not guaranteed for every device. You may need to do some manual configuration for things such as NVIDIA drivers.
 - The default user (autologin) is `live` with no password.
 - `greetd` (in conjunction with `greetd-tuigreet`) is used as the login manager.
