@@ -47,4 +47,4 @@ You can flash it to an external drive with your tool of choice, `dd` works fine 
 - Sometimes `labwc` will kill itself and kick you back to the login screen, requiring you to log in again. This only happens once per boot. Could be an issue with the autostart.
 - Virtualbox does not make it to the desktop. I don't know why, maybe the bundled Guest Additions are causing it? The `.iso` image works fine everywhere else.
 - Polkit non-functional. Not too sure, currently trying out some different auth agents.
-- Audio does not work yet. Again, I don't really know why. Troubleshooting according to the Archwiki.
+- ~~Audio does not work yet. Again, I don't really know why. Troubleshooting according to the Archwiki.~~ Paws fixed it!
