@@ -8,7 +8,7 @@ Please see [the archiso wiki page](https://wiki.archlinux.org/title/Archiso) for
 - Minimalistn't Wayland `labwc` compositor, running a customized `lxqt` session + `swaylock-effects`
 - `qterminal` as the terminal app
 - NetworkManager and Pipewire for networking and audio
-- Bundled applications: `nano`, `htop`, `fastfetch`, `parole`, `mousepad`, `libreoffice-fresh`, `gparted`, `thunar`, `wikiman`, `arch-wiki-docs`, `librewolf`. If you wish, you can remove `libreoffice-fresh`, `wikiman`, `arch-wiki-docs` and `librewolf` from `packages.x86_64` for a slimmer system.
+- Bundled applications: `nano`, `htop`, `fastfetch`, `parole`, `mousepad`, `libreoffice-fresh`, `gparted`, `thunar`, `wikiman`, `arch-wiki-docs`, `firefox-esr`. If you wish, you can remove `libreoffice-fresh`, `wikiman`, `arch-wiki-docs` and `firefox-esr` from `packages.x86_64` for a slimmer system.
 - Packages from the AUR can be installed via `paru`, alternatively [chaotic-aur](https://aur.chaotic.cx/) is also included as a custom repository for some pre-built AUR packages.
 - Flatpak pre-installed
 
