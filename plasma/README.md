@@ -1,4 +1,6 @@
-Pre-installed applications:
+# KNBnoob1's custom Archiso profile (LXQt Variant)
+
+## Pre-installed applications:
 
 - Terminal: `konsole` with customized `oh-my-zsh`
 - Task Manager/Resource Monitor: `htop`, `plasma-systemmonitor`
