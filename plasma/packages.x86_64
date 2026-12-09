@@ -1,0 +1,102 @@
+# Minimal set of packages (list derived from archiso's "baseline" profile with some changes)
+base
+linux
+mkinitcpio
+mkinitcpio-archiso
+open-vm-tools
+openssh
+pv
+qemu-guest-agent
+syslinux
+
+# paru (AUR helper) and chaotic-aur package repo
+paru
+chaotic-keyring
+chaotic-mirrorlist
+
+# Additional system packages
+intel-ucode
+amd-ucode
+linux-firmware
+dosfstools
+ntfs-3g
+ntfsprogs
+grub
+udisks2
+sudo
+bash-completion
+flatpak
+
+# Network and audio support 
+networkmanager
+pipewire
+lib32-pipewire
+pipewire-audio
+pipewire-alsa
+pipewire-jack
+pipewire-pulse
+
+# Window manager 
+xorg-xwayland
+
+# Login manager
+greetd
+greetd-tuigreet
+
+# lxqt components
+plasma-desktop
+breeze
+breeze-cursors
+breeze-gtk
+drkonqi
+kde-cli-tools
+kde-gtk-config
+kdecoration
+kdeplasma-addons
+kglobalacceld
+kinfocenter
+kmenuedit
+kpipewire
+kscreen
+kscreenlocker
+kwayland
+kwin
+ksystemstats
+plasma-activities
+plasma-login-manager
+plasma-nm
+plasma-pa
+plasma-systemmonitor
+plasma-workspace
+plasma-integration
+plasma5-integration
+print-manager
+union
+systemsettings
+powerdevil
+polkit-kde-agent
+xdg-desktop-portal-kde
+kio-admin
+kio-extras
+kimageformats
+layer-shell-qt
+tesseract-data-eng
+
+# kde apps
+spectacle
+dolphin
+discover
+flatpak-kcm
+konsole
+kate
+
+# Other apps/utils
+nano
+htop
+fastfetch
+vlc
+firefox-esr
+libreoffice-fresh
+gparted
+wikiman
+arch-wiki-docs

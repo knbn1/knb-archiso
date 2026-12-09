@@ -1,0 +1,12 @@
+# remove from airootfs!
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = base
+
+[Action]
+Description = Creating user 'live' with UID 1000...
+When = PostTransaction
+Depends = shadow
+Exec = /usr/bin/useradd -u 1000 -G adm,wheel,uucp -p '' -m -s /usr/bin/bash live

@@ -1,0 +1,10 @@
+[terminal]
+vt = 1
+
+[default_session]
+command = "tuigreet --cmd startplasma-wayland"
+user = "greeter"
+
+[initial_session]
+command = "/usr/lib/plasma-dbus-run-session-if-needed /usr/bin/startplasma-wayland"
+user = "live"
