@@ -11,14 +11,26 @@
 - Office suite: `libreoffice-fresh`
 - Other apps: `fastfetch`, `wikiman`, `arch-wiki-docs`, `gparted`, `flatpak`
 
-## Known bugs
+## Known bugs for LXQt
 
-### `labwc` kicking you back to `greetd` (LXQt)
+### Virtualbox does not make it to the desktop
+
+This appears to be a video driver bug, according to the logs.
+
+`[EGL] command: eglInitialize, error: EGL_NOT_INITIALIZED (0x3001), message: "DR12: failed to create screen"`
+
+`[render/vulkan/vulkan.c:182] Could not create instance: ERROR_INCOMPATIBLE_DRIVER (-9)`
+
+### `labwc` kicking you back to `greetd`
 
 ~~Sometimes `labwc` will kill itself and kick you back to the login screen, requiring you to log in again. This only happens once per boot. Could be an issue with the autostart.~~ 
 
 This no longer appears to be an issue. Presumably fixed in commit [f4d33abbfa7eccd293adb4b474cfe9875e9a3c0c](https://github.com/knbn1/knb-archiso/commit/f4d33abbfa7eccd293adb4b474cfe9875e9a3c0c)
 
-### Polkit non-functional (LXQt)
+### Polkit non-functional
 
 Not too sure, currently trying out some different auth agents.
+
+### Something else?
+
+If you are experiencing something weird, either troubleshoot it yourself and make a pull request with the fix or [Open an issue](https://github.com/knbn1/knb-archiso/issues).

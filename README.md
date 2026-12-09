@@ -7,7 +7,7 @@ Please see [the archiso wiki page](https://wiki.archlinux.org/title/Archiso) for
 ## Variants:
 
 - LXQt: for low resource setups. Includes a `labwc` Wayland compositor running the LXQt desktop environment. Image size roughly 1.9GB, 4GB RAM recommended.
-- KDE Plasma: higher-end setups can use this. Mostly default KDE Plasma components, with some features removed for the sake of portability. Image size roughly 2.4GB, 8GB RAM recommended.
+- KDE Plasma: recommended for higher-end setups. Lightly customized, with some features removed for the sake of portability. Image size roughly 2.4GB, 8GB RAM recommended.
 
 ## Pre-installed apps
 
@@ -17,7 +17,7 @@ Refer to `README.md` in each profile.
 
 Prerequisites:
 
-- You will need approx. 6GB of free storage space to compile it yourself.
+- You will need approx. 8GB of free storage space to compile it yourself. This is a guess derived from the ISO file size and the sheer amount of things `pacman` downloads. Actual requirement may vary between updates. 
 - You will need the [chaotic-aur](https://aur.chaotic.cx/) repo installed on the host before compiling.
 
 Clone this repository to download the profile, either via `git clone` or clicking the green Code button at the top and selecting "Download ZIP".
@@ -26,36 +26,28 @@ Then `cd` into wherever you cloned the repository to.
 
 Make sure you have `archiso` installed on your system and build it according to [the wiki instructions](https://wiki.archlinux.org/title/Archiso#Build_the_ISO).
 
-To build LXQt, set the profile to `lxqt`, and `plasma` vice versa.
+To build LXQt, use the `lxqt` profile, and vice versa for `plasma`.
 
 If you get a "disk quota exceeded" error, you should change the work directory to another place on your disk instead of using `/tmp` in RAM.
 
-The resulting `.iso` image will be named `knb-archiso-[edition]-yyyy.mm.dd-x86_64.iso`, located in whatever you set the output directory as.
+The resulting `.iso` image will be named `knb-archiso-[variant]-yyyy.mm.dd-x86_64.iso`, located in whatever you set the output directory as.
 
 After compiling, you can flash it to an external drive with your tool of choice, `dd` works fine enough.
 
 ## Notes
 
-- Tested both on QEMU and several laptops, but stability is not guaranteed for every device. You may need to do some manual configuration for things such as NVIDIA drivers.
+- Tested both on QEMU and several laptops, but stability is not guaranteed for every device/configuration. You may need to do some manual setup for things such as NVIDIA drivers.
 - Cowspace (Copy-on-Write space, essentially the RAM disk) size differs between variants: LXQt uses 500MB, while Plasma uses 1GB.
 - The default user (autologin) is `live` with no password.
 - `greetd` (in conjunction with `greetd-tuigreet`) is used as the login manager.
 - No installer application included, this is meant to be used purely as a live environment. You can however manually install by using `pacstrap` and copying over my configuration files from `/etc/skel`.
-- This software is provided as is, if you want to make your own profile then feel free to use mine as a template. Of course it's recommended you follow the [actual guide on the ArchWiki](https://wiki.archlinux.org/title/Archiso).
+- This profile is provided as-is, if you want to make your own profile then feel free to use mine as a template. Of course it's recommended you follow the [actual guide on the ArchWiki](https://wiki.archlinux.org/title/Archiso).
 
 ## Known bugs
 
 Refer to `README.md` in each profile.
 
 Below are some bugs that affect both variants.
-
-### Virtualbox does not make it to the desktop
-
-This appears to be a video driver bug, according to the logs.
-
-`[EGL] command: eglInitialize, error: EGL_NOT_INITIALIZED (0x3001), message: "DR12: failed to create screen"`
-
-`[render/vulkan/vulkan.c:182] Could not create instance: ERROR_INCOMPATIBLE_DRIVER (-9)`
 
 ### Audio non-functional/shows "Dummy output"
 
