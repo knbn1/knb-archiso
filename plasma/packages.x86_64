@@ -24,7 +24,7 @@ ntfsprogs
 grub
 udisks2
 sudo
-bash-completion
+zsh
 flatpak
 
 # Network and audio support 

@@ -9,4 +9,4 @@ Target = base
 Description = Creating user 'live' with UID 1000...
 When = PostTransaction
 Depends = shadow
-Exec = /usr/bin/useradd -u 1000 -G adm,wheel,uucp -p '' -m -s /usr/bin/bash live
+Exec = /usr/bin/useradd -u 1000 -G adm,wheel,uucp -p '' -m -s /usr/bin/zsh live
