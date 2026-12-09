@@ -6,6 +6,7 @@
 - Task Manager/Resource Monitor: `htop`
 - Web browser: `firefox-esr`
 - Text editors: `nano`, `mousepad`
+- Image viewer: `lximage-qt`
 - File manager: `thunar`
 - Media player: `parole`
 - Office suite: `libreoffice-fresh`

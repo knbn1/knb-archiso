@@ -8,8 +8,8 @@ Rows=1
 BorderActivate=9
 
 [ElectricBorders]
+BottomRight=ShowDesktop
 TopLeft=ApplicationLauncher
-TopRight=ShowDesktop
 
 [Tiling][52935c5e-67ab-43ad-b6c3-06f361733445][a1e152c3-2e43-4c52-9749-b5053e61e139]
 padding=4

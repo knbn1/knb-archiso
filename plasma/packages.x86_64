@@ -27,7 +27,7 @@ sudo
 zsh
 flatpak
 
-# Network and audio support 
+# Network, Bluetooth and audio support
 networkmanager
 pipewire
 lib32-pipewire
@@ -35,6 +35,9 @@ pipewire-audio
 pipewire-alsa
 pipewire-jack
 pipewire-pulse
+bluez
+bluez-utils
+bluez-obex
 
 # Window manager 
 xorg-xwayland
@@ -43,11 +46,12 @@ xorg-xwayland
 greetd
 greetd-tuigreet
 
-# lxqt components
+# Plasma components
 plasma-desktop
 breeze
 breeze-cursors
 breeze-gtk
+bluedevil
 drkonqi
 kde-cli-tools
 kde-gtk-config
@@ -90,6 +94,7 @@ discover
 flatpak-kcm
 konsole
 kate
+gwenview
 
 # Other apps/utils
 nano

@@ -20,6 +20,9 @@ wallpaperplugin=org.kde.image
 DialogHeight=630
 DialogWidth=810
 
+[Containments][25][General]
+url=desktop:/Desktop/
+
 [Containments][25][Wallpaper][org.kde.image][General]
 Image=file:///home/live/wallpaper.png
 SlidePaths=/home/live/.local/share/wallpapers/,/usr/share/wallpapers/
@@ -145,16 +148,28 @@ plugin=org.kde.plasma.digitalclock
 popupHeight=451
 popupWidth=560
 
-[Containments][26][Applets][46]
-immutability=1
-plugin=org.kde.plasma.showdesktop
+[Containments][26][Applets][45][Configuration][Appearance]
+dateFormat=isoDate
+use24hFormat=0
+
+[Containments][26][Applets][45][Configuration][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
 
 [Containments][26][Applets][58]
 immutability=1
 plugin=org.kde.plasma.panelspacer
 
+[Containments][26][Applets][60]
+immutability=1
+plugin=org.kde.plasma.pager
+
+[Containments][26][Applets][61]
+immutability=1
+plugin=org.kde.plasma.marginsseparator
+
 [Containments][26][General]
-AppletOrder=27;30;58;31;45;46
+AppletOrder=27;30;60;61;58;31;45
 
 [Containments][49]
 activityId=
@@ -215,10 +230,6 @@ highPrioritySensorIds=["cpu/all/usage"]
 lowPrioritySensorIds=["cpu/all/cpuCount","cpu/all/coreCount"]
 totalSensors=["cpu/all/usage"]
 
-[Containments][49][Applets][52]
-immutability=1
-plugin=org.kde.plasma.pager
-
 [Containments][49][Applets][53]
 immutability=1
 plugin=org.kde.plasma.icontasks
@@ -230,10 +241,6 @@ launchers=applications:org.kde.konsole.desktop,preferred://filemanager,applicati
 immutability=1
 plugin=org.kde.plasma.panelspacer
 
-[Containments][49][Applets][55]
-immutability=1
-plugin=org.kde.plasma.panelspacer
-
 [Containments][49][Applets][56]
 immutability=1
 plugin=org.kde.plasma.marginsseparator
@@ -242,8 +249,13 @@ plugin=org.kde.plasma.marginsseparator
 immutability=1
 plugin=org.kde.plasma.marginsseparator
 
+[Containments][49][Applets][59]
+immutability=1
+plugin=org.kde.plasma.showdesktop
+
 [Containments][49][General]
-AppletOrder=52;57;55;53;54;56;50;51
+AppletOrder=53;57;54;56;50;51;59
 
 [ScreenMapping]
-itemsOnDisabledScreens=
+itemsOnDisabledScreens=0,b1474821-0bc3-4c87-a5d3-fbd579f1cd7a,6,desktop:/Pictures,desktop:/wallpaper.png,desktop:/Downloads,desktop:/Documents,desktop:/Videos,desktop:/Music
+screenMapping=desktop:/Desktop,0,b1474821-0bc3-4c87-a5d3-fbd579f1cd7a

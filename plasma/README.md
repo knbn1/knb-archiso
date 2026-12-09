@@ -6,6 +6,7 @@
 - Task Manager/Resource Monitor: `htop`, `plasma-systemmonitor`
 - Web browser: `firefox-esr`
 - Text editors: `nano`, `kate`
+- Image viewer: `gwenview`
 - File managers: `dolphin`
 - Media player: `vlc`
 - Office suite: `libreoffice-fresh`

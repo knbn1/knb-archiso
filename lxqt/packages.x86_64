@@ -36,6 +36,8 @@ pipewire-alsa
 pipewire-jack
 pipewire-pulse
 bluez
+bluez-utils
+bluez-obex
 
 # Window manager 
 labwc
@@ -48,7 +50,7 @@ xorg-xwayland
 greetd
 greetd-tuigreet
 
-# lxqt components
+# LXQt components
 lximage-qt
 lxqt-about
 lxqt-admin
