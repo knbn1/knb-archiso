@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE khotnewstuff3>
+<hotnewstuffregistry>
+ <stuff category="132">
+  <name>Candy icons</name>
+  <providerid>api.kde-look.org</providerid>
+  <author>eliverlara</author>
+  <homepage>https://store.kde.org/p/1305251</homepage>
+  <licence></licence>
+  <version>0.24</version>
+  <rating>96</rating>
+  <downloads>759</downloads>
+  <installedfile>/home/live/.local/share/icons/candy-icons/*</installedfile>
+  <id>1305251</id>
+  <releasedate>2026-10-26</releasedate>
+  <summary>&lt;h2>Support Me &amp;hearts;&lt;br />Your support is truly vital to keep this and my other linux projects alive, so it would be great if you consider becoming a supporter on any of the different platforms, any help means a lot&lt;br />&lt;br />- &lt;a href="https://github.com/sponsors/eliverlara">Become a sponsor on github&lt;/a>&lt;br />- &lt;a href="https://ko-fi.com/eliverlara">Become a sponsor on Ko-fi&lt;/a>&lt;br />- &lt;a href="https://www.paypal.com/paypalme/eliverlara">Donate using PayPal&lt;/a>&lt;br />&lt;br />Sweet gradient icon theme originally created to fit my &lt;a href="https://www.gnome-look.org/p/1253385/">Sweet&lt;/a> theme&lt;br />&lt;br />If you want you can combine them with any of the options provided in &lt;a href="https://www.opendesktop.org/p/1284047/">sweet-folders&lt;/a> as shown in the second screenshot&lt;br />&lt;br />&lt;b>Note&lt;/b>&lt;br />&lt;br />To request for icons please &lt;a href="https://github.com/EliverLara/candy-icons/issues">open an issue&lt;/a> on github, or if you want to contribute open a &lt;a href="https://github.com/EliverLara/candy-icons/pulls">pull request&lt;/a>&lt;/h2></summary>
+  <changelog></changelog>
+  <preview>https://images.pling.com/cache/770x540-4/img/00/00/36/61/48/1305251/4312748331a5528be7ec2f64b811c6c96259.png</preview>
+  <previewBig>https://images.pling.com/cache/770x540-4/img/00/00/36/61/48/1305251/4312748331a5528be7ec2f64b811c6c96259.png</previewBig>
+  <payload>https://files06.pling.com/api/files/download/j/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MTc5MzA0OTU1OCwidSI6bnVsbCwicyI6IjFlNjBlMjBlNjhlNWIwNTI1YmRiYTc0MmU4ZmQwNzUzMzIyOGEwY2RiMmQ2ZDYxYzJkMzc0NjU5YTc2ZGI3MDg2OWU3OTU4ZDVhZTY1ZjI2YmNiNDJhZWM3YjViZmYzY2NkM2M1NjgxNWQ1OTQxMTk4MDYwYjEyYTllMzBjNGQzIiwidCI6MTc5NjgyOTA0MCwibyI6MSwibHQiOiJkb3dubG9hZCIsImp0aSI6Ijk0YmUxNDEwMTNiNTc1ZWM1OThlMjkxNzNmZTdiNDE3IiwiaWF0IjoxNzk2ODI1NDQwLCJleHAiOjE3OTY5OTgyNDAsInN0aXAiOiIxMC4xMzUuMjQ2LjE5In0.ZfZOwYtpw2RKr1tC-NMlLn5alASWp6Fr5WKjW1xt4Xk/candy-icons.tar.xz</payload>
+  <tags>unix,original-product,icon-theme,linux,gplv3</tags>
+  <status>installed</status>
+ </stuff>
+</hotnewstuffregistry>

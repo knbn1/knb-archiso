@@ -1,0 +1,11 @@
+[Favorites-org.kde.plasma.kickoff.favorites.instance-27-b1474821-0bc3-4c87-a5d3-fbd579f1cd7a]
+ordering=applications:org.kde.konsole.desktop,applications:org.kde.dolphin.desktop,applications:org.kde.plasma-systemmonitor.desktop,preferred://browser,applications:vlc.desktop,applications:libreoffice-startcenter.desktop,applications:org.kde.kate.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-27-global]
+ordering=applications:org.kde.konsole.desktop,applications:org.kde.dolphin.desktop,applications:org.kde.plasma-systemmonitor.desktop,preferred://browser,applications:vlc.desktop,applications:libreoffice-startcenter.desktop,applications:org.kde.kate.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-b1474821-0bc3-4c87-a5d3-fbd579f1cd7a]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop,org.kde.discover.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-global]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop,org.kde.discover.desktop
