@@ -1,4 +1,4 @@
-# KNBnoob1's custom Archiso profile (LXQt Variant)
+# KNBnoob1's custom Archiso profile (Plasma Variant)
 
 ## Pre-installed applications:
 
