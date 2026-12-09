@@ -81,6 +81,7 @@ kio-extras
 kimageformats
 layer-shell-qt
 tesseract-data-eng
+power-profiles-daemon
 
 # kde apps
 spectacle
