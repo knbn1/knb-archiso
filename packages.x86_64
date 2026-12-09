@@ -27,7 +27,7 @@ sudo
 bash-completion
 flatpak
 
-# Network and audio support 
+# Network, Bluetooth and audio support
 networkmanager
 pipewire
 lib32-pipewire
@@ -35,6 +35,7 @@ pipewire-audio
 pipewire-alsa
 pipewire-jack
 pipewire-pulse
+bluez
 
 # Window manager 
 labwc
@@ -84,6 +85,7 @@ thunar-archive-plugin
 thunar-media-tags-plugin
 gvfs
 gvfs-mtp
+blueman
 pwvucontrol
 nano
 htop

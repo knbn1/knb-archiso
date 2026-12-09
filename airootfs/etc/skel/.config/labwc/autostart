@@ -1,3 +1,4 @@
 swaybg -i ~/wallpaper.png -m fill &
 thunar --daemon &
 nm-applet --indicator &
+blueman-applet &
