@@ -26,6 +26,7 @@ udisks2
 sudo
 zsh
 flatpak
+mkarchiso
 
 # Network, Bluetooth and audio support
 networkmanager
@@ -86,6 +87,11 @@ kimageformats
 layer-shell-qt
 tesseract-data-eng
 power-profiles-daemon
+
+# Fonts
+noto-fonts-cjk
+ttf-ms-fonts
+ttf-vista-fonts
 
 # kde apps
 spectacle
