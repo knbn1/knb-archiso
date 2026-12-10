@@ -1,5 +1,7 @@
 # KNBnoob1's custom Archiso profile (LXQt Variant)
 
+<img width="1726" height="1080" alt="image" src="https://github.com/user-attachments/assets/052a77b9-55d4-4f62-a3ac-0dc56b8dc863" />
+
 ## Pre-installed applications
 
 - Terminal: `qterminal` with `bash`
