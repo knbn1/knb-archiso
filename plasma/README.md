@@ -1,5 +1,7 @@
 # KNBnoob1's custom Archiso profile (Plasma Variant)
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c52fde99-db75-4ff8-8383-0f5b22438770" />
+
 ## Pre-installed applications:
 
 - Terminal: `konsole` with customized `oh-my-zsh`
