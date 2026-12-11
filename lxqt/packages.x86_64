@@ -45,6 +45,7 @@ labwc-tweaks
 labwc-themes
 swaybg
 xorg-xwayland
+xorg-xhost
 
 # Login manager
 greetd

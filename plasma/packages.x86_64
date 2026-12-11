@@ -26,7 +26,7 @@ udisks2
 sudo
 zsh
 flatpak
-mkarchiso
+archiso
 
 # Network, Bluetooth and audio support
 networkmanager
@@ -91,7 +91,6 @@ power-profiles-daemon
 # Fonts
 noto-fonts-cjk
 ttf-ms-fonts
-ttf-vista-fonts
 
 # kde apps
 spectacle
